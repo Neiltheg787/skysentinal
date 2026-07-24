@@ -35,7 +35,6 @@ Frontend Supabase configuration is read from Vite environment variables:
 ```sh
 VITE_SUPABASE_URL=
 VITE_SUPABASE_PUBLISHABLE_KEY=
-VITE_TWITCH_PARENT=
 ```
 
 OpenAI and ElevenLabs are used by the Supabase Edge Function and must remain
@@ -77,7 +76,6 @@ This project is built with:
 ## How can I deploy this project?
 
 Deploy the Vite client with the required `VITE_SUPABASE_URL` and
-`VITE_SUPABASE_PUBLISHABLE_KEY` values from your fresh Supabase project. Set
-`VITE_TWITCH_PARENT` to the hostname that serves the client. Deploy the `chat`
-Edge Function with `OPENAI_API_KEY`, `ELEVEN_LABS_API_KEY`, and optionally
-`ELEVEN_LABS_VOICE_ID` set as Supabase secrets.
+`VITE_SUPABASE_PUBLISHABLE_KEY` values from your fresh Supabase project. Deploy
+the `chat` Edge Function with `OPENAI_API_KEY`, `ELEVEN_LABS_API_KEY`, and
+optionally `ELEVEN_LABS_VOICE_ID` set as Supabase secrets.

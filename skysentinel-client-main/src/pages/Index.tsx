@@ -34,7 +34,7 @@ const Index = () => {
           <RadarView dots={radarDots}/>
         </DashboardSection>
 
-        <DashboardSection title="Live Feed" className="h-[calc(50vh-2rem)]">
+        <DashboardSection title="Live Forward Camera Feed" className="h-[calc(50vh-2rem)]">
           <LiveFeed/>
         </DashboardSection>
       </div>
